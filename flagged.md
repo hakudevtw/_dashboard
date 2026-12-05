@@ -3,3 +3,4 @@
 可能影響你的事，一行一則：日期｜官方或媒體｜一句話｜連結。保留 6 個月。
 
 - 2026-12-02｜官方｜永住許可ガイドライン頁面標示「令和8年2月24日改訂」；你的筆記寫新審查基準 2026-10 生效，兩者待對照｜https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan50.html
+- 2026-12-01｜官方｜Next.js 預告十二月安全更新（Upcoming Next.js December Security Release），若你的專案用 Next.js 請留意升級｜https://nextjs.org/blog
