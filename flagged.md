@@ -5,3 +5,4 @@
 - 2026-12-02｜官方｜永住許可ガイドライン頁面標示「令和8年2月24日改訂」；你的筆記寫新審查基準 2026-10 生效，兩者待對照｜https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan50.html
 - 2026-12-01｜官方｜Next.js 預告十二月安全更新（Upcoming Next.js December Security Release），若你的專案用 Next.js 請留意升級｜https://nextjs.org/blog
 2026-12-08｜媒體｜Linux 核心 4.11 起非特權使用者可劫持 TCP 連接埠（oss-security 通報），若 Home Lab 用 Linux 請留意核心更新｜https://www.openwall.com/lists/oss-security/2026/12/07/3
+2026-12-09｜官方｜HashiCorp 公告 CI 系統安全事件（HCSEC-2026-64），若你的基礎設施使用 HashiCorp 工具請留意後續說明｜https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
