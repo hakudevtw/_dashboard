@@ -6,3 +6,4 @@
 - 2026-12-01｜官方｜Next.js 預告十二月安全更新（Upcoming Next.js December Security Release），若你的專案用 Next.js 請留意升級｜https://nextjs.org/blog
 2026-12-08｜媒體｜Linux 核心 4.11 起非特權使用者可劫持 TCP 連接埠（oss-security 通報），若 Home Lab 用 Linux 請留意核心更新｜https://www.openwall.com/lists/oss-security/2026/12/07/3
 2026-12-09｜官方｜HashiCorp 公告 CI 系統安全事件（HCSEC-2026-64），若你的基礎設施使用 HashiCorp 工具請留意後續說明｜https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+2026-12-10｜官方｜HashiCorp 更新 HCSEC-2026-64：HN 標題指出 HCP Terraform 有未授權存取，若使用 HCP Terraform 請查看公告｜https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844
