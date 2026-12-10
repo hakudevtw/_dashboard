@@ -7,3 +7,4 @@
 2026-12-08｜媒體｜Linux 核心 4.11 起非特權使用者可劫持 TCP 連接埠（oss-security 通報），若 Home Lab 用 Linux 請留意核心更新｜https://www.openwall.com/lists/oss-security/2026/12/07/3
 2026-12-09｜官方｜HashiCorp 公告 CI 系統安全事件（HCSEC-2026-64），若你的基礎設施使用 HashiCorp 工具請留意後續說明｜https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
 2026-12-10｜官方｜HashiCorp 更新 HCSEC-2026-64：HN 標題指出 HCP Terraform 有未授權存取，若使用 HCP Terraform 請查看公告｜https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844
+2026-12-11｜媒體｜GitLab 被指向所有實例推送 prompt injection（個人部落格通報，未經官方證實），若 Home Lab 或工作有自架 GitLab 請留意｜https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
