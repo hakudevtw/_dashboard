@@ -6,3 +6,4 @@
 2026-12-12｜媒體｜HN 熱門貼文稱全球護照、簽證與出入境系統存在可被完全控制的漏洞（個人部落格通報，未經官方證實，未確認是否涉及日本），僅供留意｜https://eaton-works.com/2026/12/10/god-mode-at-the-border/
 2026-12-11｜官方｜Home Assistant 發佈 2026.12.2 重大安全更新，若 Home Lab 有跑 Home Assistant 請盡快更新｜https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/
 2026-12-12｜媒體｜MediaTek AP 驅動被通報 WPA2/WPA3 驗證繞過等漏洞（oss-security，未確認影響範圍），若家用路由器／AP 使用 MediaTek 晶片請留意韌體更新｜https://www.openwall.com/lists/oss-security/2026/12/12/5
+2026-12-14｜媒體｜HN 標題稱 HCP Terraform 週末後仍中斷（尚未確認原因，官方狀態頁為 status.hashicorp.com），若工作或 Home Lab 使用 HCP Terraform 請留意｜https://status.hashicorp.com
