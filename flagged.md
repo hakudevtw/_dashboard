@@ -7,3 +7,4 @@
 2026-12-11｜官方｜Home Assistant 發佈 2026.12.2 重大安全更新，若 Home Lab 有跑 Home Assistant 請盡快更新｜https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/
 2026-12-12｜媒體｜MediaTek AP 驅動被通報 WPA2/WPA3 驗證繞過等漏洞（oss-security，未確認影響範圍），若家用路由器／AP 使用 MediaTek 晶片請留意韌體更新｜https://www.openwall.com/lists/oss-security/2026/12/12/5
 2026-12-14｜媒體｜HN 標題稱 HCP Terraform 週末後仍中斷（尚未確認原因，官方狀態頁為 status.hashicorp.com），若工作或 Home Lab 使用 HCP Terraform 請留意｜https://status.hashicorp.com
+2026-12-16｜媒體｜HN 熱門貼文稱有研究者在 Apple 未回應後公開 iOS 零日漏洞（GitHub 儲存庫，未經官方證實），若使用 iPhone 請留意系統更新｜https://github.com/lostfnm/hotd0g
