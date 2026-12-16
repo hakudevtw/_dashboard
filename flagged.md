@@ -8,3 +8,5 @@
 2026-12-12｜媒體｜MediaTek AP 驅動被通報 WPA2/WPA3 驗證繞過等漏洞（oss-security，未確認影響範圍），若家用路由器／AP 使用 MediaTek 晶片請留意韌體更新｜https://www.openwall.com/lists/oss-security/2026/12/12/5
 2026-12-14｜媒體｜HN 標題稱 HCP Terraform 週末後仍中斷（尚未確認原因，官方狀態頁為 status.hashicorp.com），若工作或 Home Lab 使用 HCP Terraform 請留意｜https://status.hashicorp.com
 2026-12-16｜媒體｜HN 熱門貼文稱有研究者在 Apple 未回應後公開 iOS 零日漏洞（GitHub 儲存庫，未經官方證實），若使用 iPhone 請留意系統更新｜https://github.com/lostfnm/hotd0g
+2026-12-17｜官方｜Redis 公告開發系統資安事件，約 26 個客戶資料庫的備份被取走，若工作或 Home Lab 使用 Redis 雲端服務請查看公告｜https://redis.io/blog/security-incident-redis-development-systems-122026/
+2026-12-17｜媒體｜HN 熱門貼文稱 iOS 點選「不允許」後 App 仍可存取相機（CVE-2026-86990，個人研究者通報，未經官方證實），若使用 iPhone 請留意系統更新｜https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/
