@@ -10,3 +10,5 @@
 2026-12-16｜媒體｜HN 熱門貼文稱有研究者在 Apple 未回應後公開 iOS 零日漏洞（GitHub 儲存庫，未經官方證實），若使用 iPhone 請留意系統更新｜https://github.com/lostfnm/hotd0g
 2026-12-17｜官方｜Redis 公告開發系統資安事件，約 26 個客戶資料庫的備份被取走，若工作或 Home Lab 使用 Redis 雲端服務請查看公告｜https://redis.io/blog/security-incident-redis-development-systems-122026/
 2026-12-17｜媒體｜HN 熱門貼文稱 iOS 點選「不允許」後 App 仍可存取相機（CVE-2026-86990，個人研究者通報，未經官方證實），若使用 iPhone 請留意系統更新｜https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/
+2026-12-18｜官方｜HN 熱門貼文稱 Red Hat Keycloak 一個 CVSS 9.6 漏洞正被利用（NVD 條目，細節未讀），若 Home Lab 或工作使用 Keycloak 請查看公告｜https://nvd.nist.gov/vuln/detail/cve-2026-127227
+2026-12-18｜媒體｜HN 熱門貼文稱 1Password 自動填入曾洩漏姓名、電子郵件與部分卡號（研究團隊部落格，未經官方證實），若使用 1Password 請查看詳情｜https://www.terra.security/blog/1leak-1password-autofill-leak
