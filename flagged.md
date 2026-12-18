@@ -12,3 +12,6 @@
 2026-12-17｜媒體｜HN 熱門貼文稱 iOS 點選「不允許」後 App 仍可存取相機（CVE-2026-86990，個人研究者通報，未經官方證實），若使用 iPhone 請留意系統更新｜https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/
 2026-12-18｜官方｜HN 熱門貼文稱 Red Hat Keycloak 一個 CVSS 9.6 漏洞正被利用（NVD 條目，細節未讀），若 Home Lab 或工作使用 Keycloak 請查看公告｜https://nvd.nist.gov/vuln/detail/cve-2026-127227
 2026-12-18｜媒體｜HN 熱門貼文稱 1Password 自動填入曾洩漏姓名、電子郵件與部分卡號（研究團隊部落格，未經官方證實），若使用 1Password 請查看詳情｜https://www.terra.security/blog/1leak-1password-autofill-leak
+2026-12-19｜媒體｜NHK：北海道發生震度5強地震後，氣象庁發布後發地震注意情報（對象 182 個自治體，含北海道、東北、關東 7 道縣），請留意官方指示並備好避難用品｜https://news.web.nhk/newsweb/na/nd-20261218de94083
+2026-12-19｜媒體｜NHK：12-19 至 12-20 關東甲信山區大雪，東京 23 區也可能積雪，外出與交通請留意｜https://news.web.nhk/newsweb/na/nd-20261219de94146
+2026-12-19｜媒體｜HN 貼文稱 Redis 遭 GitHub 帳號被劫持、波及套件簽章金鑰（個人網站通報，未經官方證實），若使用 Redis 套件請留意官方公告｜https://knoxcall.com/blog/article/redis-github-breach-package-signing-key
